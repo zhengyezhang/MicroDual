@@ -1,0 +1,15 @@
+/data/
+/weights/
+/vendor/
+/runs/
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.py[cod]
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.npz
+.env*

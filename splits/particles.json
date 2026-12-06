@@ -1,0 +1,895 @@
+{
+  "dataset": "particles",
+  "classes": [
+    "background",
+    "particle"
+  ],
+  "splits": {
+    "train": [
+      "P_low_Positive_Examples_Img10",
+      "P_low_Positive_Examples_Img2",
+      "P_low_Positive_Examples_Img4",
+      "P_low_Positive_Examples_Img5",
+      "P_low_Positive_Examples_Img7",
+      "P_low_Positive_Examples_Img8",
+      "P_low_Positive_Examples_Img9",
+      "P_low_Positive_Examples_Training_Img10",
+      "P_low_Positive_Examples_Training_Img19",
+      "P_low_Positive_Examples_Training_Img7",
+      "P_low_Positive_Examples_Training_Img8",
+      "P_low_Round_3_Img10",
+      "P_low_Round_3_Img16",
+      "P_low_Round_3_Img19",
+      "P_low_Round_3_Img2",
+      "P_low_Round_3_Img3",
+      "P_low_Round_3_Img4",
+      "P_low_Round_3_Img5",
+      "P_low_Round_3_Img7",
+      "P_low_Round_3_Img8",
+      "P_low_Round_3_Img9",
+      "P_low_Varied_Brightness_Img10",
+      "P_low_Varied_Brightness_Img2",
+      "P_low_Varied_Brightness_Img3",
+      "P_low_Varied_Brightness_Img4",
+      "P_low_Varied_Brightness_Img5",
+      "P_low_Varied_Brightness_Img7",
+      "P_low_Varied_Brightness_Img8",
+      "P_low_Varied_Brightness_Img9",
+      "P_high_010",
+      "P_high_016",
+      "P_high_019",
+      "P_high_02",
+      "P_high_021",
+      "P_high_023",
+      "P_high_025",
+      "P_high_026",
+      "P_high_027",
+      "P_high_028",
+      "P_high_03",
+      "P_high_031",
+      "P_high_032",
+      "P_high_033",
+      "P_high_034",
+      "P_high_035",
+      "P_high_036",
+      "P_high_037",
+      "P_high_038",
+      "P_high_039",
+      "P_high_04",
+      "P_high_040",
+      "P_high_05",
+      "P_high_07",
+      "P_high_08",
+      "P_high_09"
+    ],
+    "val": [
+      "P_low_Positive_Examples_Img14",
+      "P_low_Positive_Examples_Img15",
+      "P_low_Positive_Examples_Training_Img13",
+      "P_low_Positive_Examples_Training_Img14",
+      "P_low_Positive_Examples_Training_Img15",
+      "P_low_Round_3_Img13",
+      "P_low_Round_3_Img14",
+      "P_low_Round_3_Img15",
+      "P_low_Round_3_Img17",
+      "P_high_013",
+      "P_high_014",
+      "P_high_015",
+      "P_high_017",
+      "P_high_029",
+      "P_high_030"
+    ],
+    "test": [
+      "P_low_Positive_Examples_Img11",
+      "P_low_Positive_Examples_Training_Img1",
+      "P_low_Positive_Examples_Training_Img12",
+      "P_low_Positive_Examples_Training_Img20",
+      "P_low_Positive_Examples_Training_Img6",
+      "P_low_Round_3_Img1",
+      "P_low_Round_3_Img11",
+      "P_low_Round_3_Img12",
+      "P_low_Round_3_Img18",
+      "P_low_Round_3_Img20",
+      "P_low_Round_3_Img6",
+      "P_low_Varied_Brightness_Img1",
+      "P_low_Varied_Brightness_Img6",
+      "P_high_01",
+      "P_high_011",
+      "P_high_012",
+      "P_high_018",
+      "P_high_020",
+      "P_high_022",
+      "P_high_024",
+      "P_high_06"
+    ]
+  },
+  "labeled": [
+    "P_low_Positive_Examples_Img10",
+    "P_low_Positive_Examples_Training_Img10",
+    "P_low_Round_3_Img10",
+    "P_low_Varied_Brightness_Img10",
+    "P_high_010",
+    "P_high_026",
+    "P_high_031",
+    "P_high_032",
+    "P_high_033",
+    "P_high_037"
+  ],
+  "unlabeled": [
+    "P_low_Positive_Examples_Img2",
+    "P_low_Positive_Examples_Img4",
+    "P_low_Positive_Examples_Img5",
+    "P_low_Positive_Examples_Img7",
+    "P_low_Positive_Examples_Img8",
+    "P_low_Positive_Examples_Img9",
+    "P_low_Positive_Examples_Training_Img19",
+    "P_low_Positive_Examples_Training_Img7",
+    "P_low_Positive_Examples_Training_Img8",
+    "P_low_Round_3_Img16",
+    "P_low_Round_3_Img19",
+    "P_low_Round_3_Img2",
+    "P_low_Round_3_Img3",
+    "P_low_Round_3_Img4",
+    "P_low_Round_3_Img5",
+    "P_low_Round_3_Img7",
+    "P_low_Round_3_Img8",
+    "P_low_Round_3_Img9",
+    "P_low_Varied_Brightness_Img2",
+    "P_low_Varied_Brightness_Img3",
+    "P_low_Varied_Brightness_Img4",
+    "P_low_Varied_Brightness_Img5",
+    "P_low_Varied_Brightness_Img7",
+    "P_low_Varied_Brightness_Img8",
+    "P_low_Varied_Brightness_Img9",
+    "P_high_016",
+    "P_high_019",
+    "P_high_02",
+    "P_high_021",
+    "P_high_023",
+    "P_high_025",
+    "P_high_027",
+    "P_high_028",
+    "P_high_03",
+    "P_high_034",
+    "P_high_035",
+    "P_high_036",
+    "P_high_038",
+    "P_high_039",
+    "P_high_04",
+    "P_high_040",
+    "P_high_05",
+    "P_high_07",
+    "P_high_08",
+    "P_high_09"
+  ],
+  "records": [
+    {
+      "id": "P_low_Positive_Examples_Img10",
+      "image": "particles/P_low_Positive_Examples_Img10_image.png",
+      "mask": "particles/P_low_Positive_Examples_Img10_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Positive-Examples/Img10.png"
+    },
+    {
+      "id": "P_low_Positive_Examples_Img11",
+      "image": "particles/P_low_Positive_Examples_Img11_image.png",
+      "mask": "particles/P_low_Positive_Examples_Img11_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Positive-Examples/Img11.png"
+    },
+    {
+      "id": "P_low_Positive_Examples_Img14",
+      "image": "particles/P_low_Positive_Examples_Img14_image.png",
+      "mask": "particles/P_low_Positive_Examples_Img14_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Positive-Examples/Img14.png"
+    },
+    {
+      "id": "P_low_Positive_Examples_Img15",
+      "image": "particles/P_low_Positive_Examples_Img15_image.png",
+      "mask": "particles/P_low_Positive_Examples_Img15_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Positive-Examples/Img15.png"
+    },
+    {
+      "id": "P_low_Positive_Examples_Img2",
+      "image": "particles/P_low_Positive_Examples_Img2_image.png",
+      "mask": "particles/P_low_Positive_Examples_Img2_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Positive-Examples/Img2.png"
+    },
+    {
+      "id": "P_low_Positive_Examples_Img4",
+      "image": "particles/P_low_Positive_Examples_Img4_image.png",
+      "mask": "particles/P_low_Positive_Examples_Img4_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Positive-Examples/Img4.png"
+    },
+    {
+      "id": "P_low_Positive_Examples_Img5",
+      "image": "particles/P_low_Positive_Examples_Img5_image.png",
+      "mask": "particles/P_low_Positive_Examples_Img5_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Positive-Examples/Img5.png"
+    },
+    {
+      "id": "P_low_Positive_Examples_Img7",
+      "image": "particles/P_low_Positive_Examples_Img7_image.png",
+      "mask": "particles/P_low_Positive_Examples_Img7_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Positive-Examples/Img7.png"
+    },
+    {
+      "id": "P_low_Positive_Examples_Img8",
+      "image": "particles/P_low_Positive_Examples_Img8_image.png",
+      "mask": "particles/P_low_Positive_Examples_Img8_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Positive-Examples/Img8.png"
+    },
+    {
+      "id": "P_low_Positive_Examples_Img9",
+      "image": "particles/P_low_Positive_Examples_Img9_image.png",
+      "mask": "particles/P_low_Positive_Examples_Img9_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Positive-Examples/Img9.png"
+    },
+    {
+      "id": "P_low_Positive_Examples_Training_Img1",
+      "image": "particles/P_low_Positive_Examples_Training_Img1_image.png",
+      "mask": "particles/P_low_Positive_Examples_Training_Img1_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Positive-Examples/Training-Img1.png"
+    },
+    {
+      "id": "P_low_Positive_Examples_Training_Img10",
+      "image": "particles/P_low_Positive_Examples_Training_Img10_image.png",
+      "mask": "particles/P_low_Positive_Examples_Training_Img10_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Positive-Examples/Training-Img10.png"
+    },
+    {
+      "id": "P_low_Positive_Examples_Training_Img12",
+      "image": "particles/P_low_Positive_Examples_Training_Img12_image.png",
+      "mask": "particles/P_low_Positive_Examples_Training_Img12_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Positive-Examples/Training-Img12.png"
+    },
+    {
+      "id": "P_low_Positive_Examples_Training_Img13",
+      "image": "particles/P_low_Positive_Examples_Training_Img13_image.png",
+      "mask": "particles/P_low_Positive_Examples_Training_Img13_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Positive-Examples/Training-Img13.png"
+    },
+    {
+      "id": "P_low_Positive_Examples_Training_Img14",
+      "image": "particles/P_low_Positive_Examples_Training_Img14_image.png",
+      "mask": "particles/P_low_Positive_Examples_Training_Img14_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Positive-Examples/Training-Img14.png"
+    },
+    {
+      "id": "P_low_Positive_Examples_Training_Img15",
+      "image": "particles/P_low_Positive_Examples_Training_Img15_image.png",
+      "mask": "particles/P_low_Positive_Examples_Training_Img15_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Positive-Examples/Training-Img15.png"
+    },
+    {
+      "id": "P_low_Positive_Examples_Training_Img19",
+      "image": "particles/P_low_Positive_Examples_Training_Img19_image.png",
+      "mask": "particles/P_low_Positive_Examples_Training_Img19_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Positive-Examples/Training-Img19.png"
+    },
+    {
+      "id": "P_low_Positive_Examples_Training_Img20",
+      "image": "particles/P_low_Positive_Examples_Training_Img20_image.png",
+      "mask": "particles/P_low_Positive_Examples_Training_Img20_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Positive-Examples/Training-Img20.png"
+    },
+    {
+      "id": "P_low_Positive_Examples_Training_Img6",
+      "image": "particles/P_low_Positive_Examples_Training_Img6_image.png",
+      "mask": "particles/P_low_Positive_Examples_Training_Img6_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Positive-Examples/Training-Img6.png"
+    },
+    {
+      "id": "P_low_Positive_Examples_Training_Img7",
+      "image": "particles/P_low_Positive_Examples_Training_Img7_image.png",
+      "mask": "particles/P_low_Positive_Examples_Training_Img7_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Positive-Examples/Training-Img7.png"
+    },
+    {
+      "id": "P_low_Positive_Examples_Training_Img8",
+      "image": "particles/P_low_Positive_Examples_Training_Img8_image.png",
+      "mask": "particles/P_low_Positive_Examples_Training_Img8_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Positive-Examples/Training-Img8.png"
+    },
+    {
+      "id": "P_low_Round_3_Img1",
+      "image": "particles/P_low_Round_3_Img1_image.png",
+      "mask": "particles/P_low_Round_3_Img1_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Round-3/Img1.png"
+    },
+    {
+      "id": "P_low_Round_3_Img10",
+      "image": "particles/P_low_Round_3_Img10_image.png",
+      "mask": "particles/P_low_Round_3_Img10_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Round-3/Img10.png"
+    },
+    {
+      "id": "P_low_Round_3_Img11",
+      "image": "particles/P_low_Round_3_Img11_image.png",
+      "mask": "particles/P_low_Round_3_Img11_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Round-3/Img11.png"
+    },
+    {
+      "id": "P_low_Round_3_Img12",
+      "image": "particles/P_low_Round_3_Img12_image.png",
+      "mask": "particles/P_low_Round_3_Img12_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Round-3/Img12.png"
+    },
+    {
+      "id": "P_low_Round_3_Img13",
+      "image": "particles/P_low_Round_3_Img13_image.png",
+      "mask": "particles/P_low_Round_3_Img13_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Round-3/Img13.png"
+    },
+    {
+      "id": "P_low_Round_3_Img14",
+      "image": "particles/P_low_Round_3_Img14_image.png",
+      "mask": "particles/P_low_Round_3_Img14_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Round-3/Img14.png"
+    },
+    {
+      "id": "P_low_Round_3_Img15",
+      "image": "particles/P_low_Round_3_Img15_image.png",
+      "mask": "particles/P_low_Round_3_Img15_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Round-3/Img15.png"
+    },
+    {
+      "id": "P_low_Round_3_Img16",
+      "image": "particles/P_low_Round_3_Img16_image.png",
+      "mask": "particles/P_low_Round_3_Img16_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Round-3/Img16.png"
+    },
+    {
+      "id": "P_low_Round_3_Img17",
+      "image": "particles/P_low_Round_3_Img17_image.png",
+      "mask": "particles/P_low_Round_3_Img17_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Round-3/Img17.png"
+    },
+    {
+      "id": "P_low_Round_3_Img18",
+      "image": "particles/P_low_Round_3_Img18_image.png",
+      "mask": "particles/P_low_Round_3_Img18_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Round-3/Img18.png"
+    },
+    {
+      "id": "P_low_Round_3_Img19",
+      "image": "particles/P_low_Round_3_Img19_image.png",
+      "mask": "particles/P_low_Round_3_Img19_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Round-3/Img19.png"
+    },
+    {
+      "id": "P_low_Round_3_Img2",
+      "image": "particles/P_low_Round_3_Img2_image.png",
+      "mask": "particles/P_low_Round_3_Img2_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Round-3/Img2.png"
+    },
+    {
+      "id": "P_low_Round_3_Img20",
+      "image": "particles/P_low_Round_3_Img20_image.png",
+      "mask": "particles/P_low_Round_3_Img20_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Round-3/Img20.png"
+    },
+    {
+      "id": "P_low_Round_3_Img3",
+      "image": "particles/P_low_Round_3_Img3_image.png",
+      "mask": "particles/P_low_Round_3_Img3_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Round-3/Img3.png"
+    },
+    {
+      "id": "P_low_Round_3_Img4",
+      "image": "particles/P_low_Round_3_Img4_image.png",
+      "mask": "particles/P_low_Round_3_Img4_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Round-3/Img4.png"
+    },
+    {
+      "id": "P_low_Round_3_Img5",
+      "image": "particles/P_low_Round_3_Img5_image.png",
+      "mask": "particles/P_low_Round_3_Img5_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Round-3/Img5.png"
+    },
+    {
+      "id": "P_low_Round_3_Img6",
+      "image": "particles/P_low_Round_3_Img6_image.png",
+      "mask": "particles/P_low_Round_3_Img6_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Round-3/Img6.png"
+    },
+    {
+      "id": "P_low_Round_3_Img7",
+      "image": "particles/P_low_Round_3_Img7_image.png",
+      "mask": "particles/P_low_Round_3_Img7_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Round-3/Img7.png"
+    },
+    {
+      "id": "P_low_Round_3_Img8",
+      "image": "particles/P_low_Round_3_Img8_image.png",
+      "mask": "particles/P_low_Round_3_Img8_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Round-3/Img8.png"
+    },
+    {
+      "id": "P_low_Round_3_Img9",
+      "image": "particles/P_low_Round_3_Img9_image.png",
+      "mask": "particles/P_low_Round_3_Img9_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Round-3/Img9.png"
+    },
+    {
+      "id": "P_low_Varied_Brightness_Img1",
+      "image": "particles/P_low_Varied_Brightness_Img1_image.png",
+      "mask": "particles/P_low_Varied_Brightness_Img1_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Varied-Brightness/Img1.tiff"
+    },
+    {
+      "id": "P_low_Varied_Brightness_Img10",
+      "image": "particles/P_low_Varied_Brightness_Img10_image.png",
+      "mask": "particles/P_low_Varied_Brightness_Img10_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Varied-Brightness/Img10.tiff"
+    },
+    {
+      "id": "P_low_Varied_Brightness_Img2",
+      "image": "particles/P_low_Varied_Brightness_Img2_image.png",
+      "mask": "particles/P_low_Varied_Brightness_Img2_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Varied-Brightness/Img2.tiff"
+    },
+    {
+      "id": "P_low_Varied_Brightness_Img3",
+      "image": "particles/P_low_Varied_Brightness_Img3_image.png",
+      "mask": "particles/P_low_Varied_Brightness_Img3_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Varied-Brightness/Img3.tiff"
+    },
+    {
+      "id": "P_low_Varied_Brightness_Img4",
+      "image": "particles/P_low_Varied_Brightness_Img4_image.png",
+      "mask": "particles/P_low_Varied_Brightness_Img4_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Varied-Brightness/Img4.tiff"
+    },
+    {
+      "id": "P_low_Varied_Brightness_Img5",
+      "image": "particles/P_low_Varied_Brightness_Img5_image.png",
+      "mask": "particles/P_low_Varied_Brightness_Img5_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Varied-Brightness/Img5.tiff"
+    },
+    {
+      "id": "P_low_Varied_Brightness_Img6",
+      "image": "particles/P_low_Varied_Brightness_Img6_image.png",
+      "mask": "particles/P_low_Varied_Brightness_Img6_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Varied-Brightness/Img6.tiff"
+    },
+    {
+      "id": "P_low_Varied_Brightness_Img7",
+      "image": "particles/P_low_Varied_Brightness_Img7_image.png",
+      "mask": "particles/P_low_Varied_Brightness_Img7_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Varied-Brightness/Img7.tiff"
+    },
+    {
+      "id": "P_low_Varied_Brightness_Img8",
+      "image": "particles/P_low_Varied_Brightness_Img8_image.png",
+      "mask": "particles/P_low_Varied_Brightness_Img8_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Varied-Brightness/Img8.tiff"
+    },
+    {
+      "id": "P_low_Varied_Brightness_Img9",
+      "image": "particles/P_low_Varied_Brightness_Img9_image.png",
+      "mask": "particles/P_low_Varied_Brightness_Img9_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "Varied-Brightness/Img9.tiff"
+    },
+    {
+      "id": "P_high_01",
+      "image": "particles/P_high_01_image.png",
+      "mask": "particles/P_high_01_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "01.tiff"
+    },
+    {
+      "id": "P_high_010",
+      "image": "particles/P_high_010_image.png",
+      "mask": "particles/P_high_010_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "010.tiff"
+    },
+    {
+      "id": "P_high_011",
+      "image": "particles/P_high_011_image.png",
+      "mask": "particles/P_high_011_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "011.tiff"
+    },
+    {
+      "id": "P_high_012",
+      "image": "particles/P_high_012_image.png",
+      "mask": "particles/P_high_012_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "012.tiff"
+    },
+    {
+      "id": "P_high_013",
+      "image": "particles/P_high_013_image.png",
+      "mask": "particles/P_high_013_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "013.tiff"
+    },
+    {
+      "id": "P_high_014",
+      "image": "particles/P_high_014_image.png",
+      "mask": "particles/P_high_014_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "014.tiff"
+    },
+    {
+      "id": "P_high_015",
+      "image": "particles/P_high_015_image.png",
+      "mask": "particles/P_high_015_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "015.tiff"
+    },
+    {
+      "id": "P_high_016",
+      "image": "particles/P_high_016_image.png",
+      "mask": "particles/P_high_016_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "016.tiff"
+    },
+    {
+      "id": "P_high_017",
+      "image": "particles/P_high_017_image.png",
+      "mask": "particles/P_high_017_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "017.tiff"
+    },
+    {
+      "id": "P_high_018",
+      "image": "particles/P_high_018_image.png",
+      "mask": "particles/P_high_018_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "018.tiff"
+    },
+    {
+      "id": "P_high_019",
+      "image": "particles/P_high_019_image.png",
+      "mask": "particles/P_high_019_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "019.tiff"
+    },
+    {
+      "id": "P_high_02",
+      "image": "particles/P_high_02_image.png",
+      "mask": "particles/P_high_02_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "02.tiff"
+    },
+    {
+      "id": "P_high_020",
+      "image": "particles/P_high_020_image.png",
+      "mask": "particles/P_high_020_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "020.tiff"
+    },
+    {
+      "id": "P_high_021",
+      "image": "particles/P_high_021_image.png",
+      "mask": "particles/P_high_021_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "021.tiff"
+    },
+    {
+      "id": "P_high_022",
+      "image": "particles/P_high_022_image.png",
+      "mask": "particles/P_high_022_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "022.tiff"
+    },
+    {
+      "id": "P_high_023",
+      "image": "particles/P_high_023_image.png",
+      "mask": "particles/P_high_023_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "023.tiff"
+    },
+    {
+      "id": "P_high_024",
+      "image": "particles/P_high_024_image.png",
+      "mask": "particles/P_high_024_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "024.tiff"
+    },
+    {
+      "id": "P_high_025",
+      "image": "particles/P_high_025_image.png",
+      "mask": "particles/P_high_025_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "025.tiff"
+    },
+    {
+      "id": "P_high_026",
+      "image": "particles/P_high_026_image.png",
+      "mask": "particles/P_high_026_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "026.tiff"
+    },
+    {
+      "id": "P_high_027",
+      "image": "particles/P_high_027_image.png",
+      "mask": "particles/P_high_027_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "027.tiff"
+    },
+    {
+      "id": "P_high_028",
+      "image": "particles/P_high_028_image.png",
+      "mask": "particles/P_high_028_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "028.tiff"
+    },
+    {
+      "id": "P_high_029",
+      "image": "particles/P_high_029_image.png",
+      "mask": "particles/P_high_029_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "029.tiff"
+    },
+    {
+      "id": "P_high_03",
+      "image": "particles/P_high_03_image.png",
+      "mask": "particles/P_high_03_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "03.tiff"
+    },
+    {
+      "id": "P_high_030",
+      "image": "particles/P_high_030_image.png",
+      "mask": "particles/P_high_030_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "030.tiff"
+    },
+    {
+      "id": "P_high_031",
+      "image": "particles/P_high_031_image.png",
+      "mask": "particles/P_high_031_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "031.tiff"
+    },
+    {
+      "id": "P_high_032",
+      "image": "particles/P_high_032_image.png",
+      "mask": "particles/P_high_032_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "032.tiff"
+    },
+    {
+      "id": "P_high_033",
+      "image": "particles/P_high_033_image.png",
+      "mask": "particles/P_high_033_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "033.tiff"
+    },
+    {
+      "id": "P_high_034",
+      "image": "particles/P_high_034_image.png",
+      "mask": "particles/P_high_034_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "034.tiff"
+    },
+    {
+      "id": "P_high_035",
+      "image": "particles/P_high_035_image.png",
+      "mask": "particles/P_high_035_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "035.tiff"
+    },
+    {
+      "id": "P_high_036",
+      "image": "particles/P_high_036_image.png",
+      "mask": "particles/P_high_036_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "036.tiff"
+    },
+    {
+      "id": "P_high_037",
+      "image": "particles/P_high_037_image.png",
+      "mask": "particles/P_high_037_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "037.tiff"
+    },
+    {
+      "id": "P_high_038",
+      "image": "particles/P_high_038_image.png",
+      "mask": "particles/P_high_038_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "038.tiff"
+    },
+    {
+      "id": "P_high_039",
+      "image": "particles/P_high_039_image.png",
+      "mask": "particles/P_high_039_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "039.tiff"
+    },
+    {
+      "id": "P_high_04",
+      "image": "particles/P_high_04_image.png",
+      "mask": "particles/P_high_04_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "04.tiff"
+    },
+    {
+      "id": "P_high_040",
+      "image": "particles/P_high_040_image.png",
+      "mask": "particles/P_high_040_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "040.tiff"
+    },
+    {
+      "id": "P_high_05",
+      "image": "particles/P_high_05_image.png",
+      "mask": "particles/P_high_05_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "05.tiff"
+    },
+    {
+      "id": "P_high_06",
+      "image": "particles/P_high_06_image.png",
+      "mask": "particles/P_high_06_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "06.tiff"
+    },
+    {
+      "id": "P_high_07",
+      "image": "particles/P_high_07_image.png",
+      "mask": "particles/P_high_07_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "07.tiff"
+    },
+    {
+      "id": "P_high_08",
+      "image": "particles/P_high_08_image.png",
+      "mask": "particles/P_high_08_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "08.tiff"
+    },
+    {
+      "id": "P_high_09",
+      "image": "particles/P_high_09_image.png",
+      "mask": "particles/P_high_09_mask.png",
+      "width": 1920,
+      "height": 1200,
+      "source_image": "09.tiff"
+    }
+  ]
+}

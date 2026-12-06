@@ -1,0 +1,1583 @@
+{
+  "dataset": "metaldam",
+  "classes": [
+    "matrix",
+    "austenite",
+    "MA",
+    "precipitate",
+    "defect"
+  ],
+  "splits": {
+    "train": [
+      "micrograph1",
+      "micrograph10",
+      "micrograph11",
+      "micrograph13",
+      "micrograph14",
+      "micrograph15",
+      "micrograph18",
+      "micrograph2",
+      "micrograph22",
+      "micrograph24",
+      "micrograph26",
+      "micrograph27",
+      "micrograph29",
+      "micrograph3",
+      "micrograph30",
+      "micrograph31",
+      "micrograph33",
+      "micrograph34",
+      "micrograph35",
+      "micrograph36",
+      "micrograph37",
+      "micrograph4",
+      "micrograph40",
+      "micrograph41",
+      "micrograph5",
+      "micrograph9",
+      "extra_micrograph1",
+      "extra_micrograph10",
+      "extra_micrograph100",
+      "extra_micrograph101",
+      "extra_micrograph103",
+      "extra_micrograph104",
+      "extra_micrograph106",
+      "extra_micrograph107",
+      "extra_micrograph108",
+      "extra_micrograph11",
+      "extra_micrograph110",
+      "extra_micrograph111",
+      "extra_micrograph112",
+      "extra_micrograph114",
+      "extra_micrograph115",
+      "extra_micrograph116",
+      "extra_micrograph117",
+      "extra_micrograph118",
+      "extra_micrograph119",
+      "extra_micrograph12",
+      "extra_micrograph120",
+      "extra_micrograph121",
+      "extra_micrograph122",
+      "extra_micrograph123",
+      "extra_micrograph125",
+      "extra_micrograph127",
+      "extra_micrograph128",
+      "extra_micrograph129",
+      "extra_micrograph13",
+      "extra_micrograph130",
+      "extra_micrograph131",
+      "extra_micrograph132",
+      "extra_micrograph133",
+      "extra_micrograph134",
+      "extra_micrograph136",
+      "extra_micrograph137",
+      "extra_micrograph138",
+      "extra_micrograph139",
+      "extra_micrograph14",
+      "extra_micrograph141",
+      "extra_micrograph142",
+      "extra_micrograph143",
+      "extra_micrograph144",
+      "extra_micrograph145",
+      "extra_micrograph146",
+      "extra_micrograph147",
+      "extra_micrograph149",
+      "extra_micrograph15",
+      "extra_micrograph150",
+      "extra_micrograph152",
+      "extra_micrograph154",
+      "extra_micrograph155",
+      "extra_micrograph157",
+      "extra_micrograph158",
+      "extra_micrograph159",
+      "extra_micrograph160",
+      "extra_micrograph161",
+      "extra_micrograph162",
+      "extra_micrograph163",
+      "extra_micrograph18",
+      "extra_micrograph19",
+      "extra_micrograph2",
+      "extra_micrograph20",
+      "extra_micrograph21",
+      "extra_micrograph22",
+      "extra_micrograph23",
+      "extra_micrograph25",
+      "extra_micrograph26",
+      "extra_micrograph27",
+      "extra_micrograph28",
+      "extra_micrograph29",
+      "extra_micrograph3",
+      "extra_micrograph30",
+      "extra_micrograph31",
+      "extra_micrograph32",
+      "extra_micrograph33",
+      "extra_micrograph34",
+      "extra_micrograph37",
+      "extra_micrograph38",
+      "extra_micrograph39",
+      "extra_micrograph4",
+      "extra_micrograph40",
+      "extra_micrograph41",
+      "extra_micrograph42",
+      "extra_micrograph44",
+      "extra_micrograph45",
+      "extra_micrograph46",
+      "extra_micrograph48",
+      "extra_micrograph49",
+      "extra_micrograph5",
+      "extra_micrograph50",
+      "extra_micrograph52",
+      "extra_micrograph53",
+      "extra_micrograph54",
+      "extra_micrograph55",
+      "extra_micrograph57",
+      "extra_micrograph58",
+      "extra_micrograph59",
+      "extra_micrograph6",
+      "extra_micrograph60",
+      "extra_micrograph61",
+      "extra_micrograph63",
+      "extra_micrograph64",
+      "extra_micrograph66",
+      "extra_micrograph67",
+      "extra_micrograph68",
+      "extra_micrograph69",
+      "extra_micrograph7",
+      "extra_micrograph70",
+      "extra_micrograph71",
+      "extra_micrograph73",
+      "extra_micrograph74",
+      "extra_micrograph75",
+      "extra_micrograph76",
+      "extra_micrograph78",
+      "extra_micrograph79",
+      "extra_micrograph8",
+      "extra_micrograph80",
+      "extra_micrograph82",
+      "extra_micrograph84",
+      "extra_micrograph85",
+      "extra_micrograph87",
+      "extra_micrograph88",
+      "extra_micrograph89",
+      "extra_micrograph90",
+      "extra_micrograph91",
+      "extra_micrograph92",
+      "extra_micrograph93",
+      "extra_micrograph94",
+      "extra_micrograph95",
+      "extra_micrograph96",
+      "extra_micrograph97",
+      "extra_micrograph99"
+    ],
+    "val": [
+      "micrograph0",
+      "micrograph12",
+      "micrograph20",
+      "micrograph28",
+      "micrograph32",
+      "micrograph38",
+      "micrograph39",
+      "micrograph8"
+    ],
+    "test": [
+      "micrograph16",
+      "micrograph17",
+      "micrograph19",
+      "micrograph21",
+      "micrograph23",
+      "micrograph25",
+      "micrograph6",
+      "micrograph7"
+    ]
+  },
+  "labeled": [
+    "micrograph15",
+    "micrograph2",
+    "micrograph22",
+    "micrograph24",
+    "micrograph37",
+    "micrograph4",
+    "micrograph41"
+  ],
+  "unlabeled": [
+    "micrograph1",
+    "micrograph10",
+    "micrograph11",
+    "micrograph13",
+    "micrograph14",
+    "micrograph18",
+    "micrograph26",
+    "micrograph27",
+    "micrograph29",
+    "micrograph3",
+    "micrograph30",
+    "micrograph31",
+    "micrograph33",
+    "micrograph34",
+    "micrograph35",
+    "micrograph36",
+    "micrograph40",
+    "micrograph5",
+    "micrograph9",
+    "extra_micrograph1",
+    "extra_micrograph10",
+    "extra_micrograph100",
+    "extra_micrograph101",
+    "extra_micrograph103",
+    "extra_micrograph104",
+    "extra_micrograph106",
+    "extra_micrograph107",
+    "extra_micrograph108",
+    "extra_micrograph11",
+    "extra_micrograph110",
+    "extra_micrograph111",
+    "extra_micrograph112",
+    "extra_micrograph114",
+    "extra_micrograph115",
+    "extra_micrograph116",
+    "extra_micrograph117",
+    "extra_micrograph118",
+    "extra_micrograph119",
+    "extra_micrograph12",
+    "extra_micrograph120",
+    "extra_micrograph121",
+    "extra_micrograph122",
+    "extra_micrograph123",
+    "extra_micrograph125",
+    "extra_micrograph127",
+    "extra_micrograph128",
+    "extra_micrograph129",
+    "extra_micrograph13",
+    "extra_micrograph130",
+    "extra_micrograph131",
+    "extra_micrograph132",
+    "extra_micrograph133",
+    "extra_micrograph134",
+    "extra_micrograph136",
+    "extra_micrograph137",
+    "extra_micrograph138",
+    "extra_micrograph139",
+    "extra_micrograph14",
+    "extra_micrograph141",
+    "extra_micrograph142",
+    "extra_micrograph143",
+    "extra_micrograph144",
+    "extra_micrograph145",
+    "extra_micrograph146",
+    "extra_micrograph147",
+    "extra_micrograph149",
+    "extra_micrograph15",
+    "extra_micrograph150",
+    "extra_micrograph152",
+    "extra_micrograph154",
+    "extra_micrograph155",
+    "extra_micrograph157",
+    "extra_micrograph158",
+    "extra_micrograph159",
+    "extra_micrograph160",
+    "extra_micrograph161",
+    "extra_micrograph162",
+    "extra_micrograph163",
+    "extra_micrograph18",
+    "extra_micrograph19",
+    "extra_micrograph2",
+    "extra_micrograph20",
+    "extra_micrograph21",
+    "extra_micrograph22",
+    "extra_micrograph23",
+    "extra_micrograph25",
+    "extra_micrograph26",
+    "extra_micrograph27",
+    "extra_micrograph28",
+    "extra_micrograph29",
+    "extra_micrograph3",
+    "extra_micrograph30",
+    "extra_micrograph31",
+    "extra_micrograph32",
+    "extra_micrograph33",
+    "extra_micrograph34",
+    "extra_micrograph37",
+    "extra_micrograph38",
+    "extra_micrograph39",
+    "extra_micrograph4",
+    "extra_micrograph40",
+    "extra_micrograph41",
+    "extra_micrograph42",
+    "extra_micrograph44",
+    "extra_micrograph45",
+    "extra_micrograph46",
+    "extra_micrograph48",
+    "extra_micrograph49",
+    "extra_micrograph5",
+    "extra_micrograph50",
+    "extra_micrograph52",
+    "extra_micrograph53",
+    "extra_micrograph54",
+    "extra_micrograph55",
+    "extra_micrograph57",
+    "extra_micrograph58",
+    "extra_micrograph59",
+    "extra_micrograph6",
+    "extra_micrograph60",
+    "extra_micrograph61",
+    "extra_micrograph63",
+    "extra_micrograph64",
+    "extra_micrograph66",
+    "extra_micrograph67",
+    "extra_micrograph68",
+    "extra_micrograph69",
+    "extra_micrograph7",
+    "extra_micrograph70",
+    "extra_micrograph71",
+    "extra_micrograph73",
+    "extra_micrograph74",
+    "extra_micrograph75",
+    "extra_micrograph76",
+    "extra_micrograph78",
+    "extra_micrograph79",
+    "extra_micrograph8",
+    "extra_micrograph80",
+    "extra_micrograph82",
+    "extra_micrograph84",
+    "extra_micrograph85",
+    "extra_micrograph87",
+    "extra_micrograph88",
+    "extra_micrograph89",
+    "extra_micrograph90",
+    "extra_micrograph91",
+    "extra_micrograph92",
+    "extra_micrograph93",
+    "extra_micrograph94",
+    "extra_micrograph95",
+    "extra_micrograph96",
+    "extra_micrograph97",
+    "extra_micrograph99"
+  ],
+  "records": [
+    {
+      "id": "micrograph0",
+      "image": "metaldam/micrograph0_image.png",
+      "mask": "metaldam/micrograph0_mask.png",
+      "width": 1024,
+      "height": 703
+    },
+    {
+      "id": "micrograph1",
+      "image": "metaldam/micrograph1_image.png",
+      "mask": "metaldam/micrograph1_mask.png",
+      "width": 1024,
+      "height": 703
+    },
+    {
+      "id": "micrograph10",
+      "image": "metaldam/micrograph10_image.png",
+      "mask": "metaldam/micrograph10_mask.png",
+      "width": 1024,
+      "height": 703
+    },
+    {
+      "id": "micrograph11",
+      "image": "metaldam/micrograph11_image.png",
+      "mask": "metaldam/micrograph11_mask.png",
+      "width": 1024,
+      "height": 703
+    },
+    {
+      "id": "micrograph12",
+      "image": "metaldam/micrograph12_image.png",
+      "mask": "metaldam/micrograph12_mask.png",
+      "width": 1024,
+      "height": 703
+    },
+    {
+      "id": "micrograph13",
+      "image": "metaldam/micrograph13_image.png",
+      "mask": "metaldam/micrograph13_mask.png",
+      "width": 1024,
+      "height": 703
+    },
+    {
+      "id": "micrograph14",
+      "image": "metaldam/micrograph14_image.png",
+      "mask": "metaldam/micrograph14_mask.png",
+      "width": 1024,
+      "height": 703
+    },
+    {
+      "id": "micrograph15",
+      "image": "metaldam/micrograph15_image.png",
+      "mask": "metaldam/micrograph15_mask.png",
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "micrograph16",
+      "image": "metaldam/micrograph16_image.png",
+      "mask": "metaldam/micrograph16_mask.png",
+      "width": 1024,
+      "height": 703
+    },
+    {
+      "id": "micrograph17",
+      "image": "metaldam/micrograph17_image.png",
+      "mask": "metaldam/micrograph17_mask.png",
+      "width": 1024,
+      "height": 703
+    },
+    {
+      "id": "micrograph18",
+      "image": "metaldam/micrograph18_image.png",
+      "mask": "metaldam/micrograph18_mask.png",
+      "width": 1024,
+      "height": 703
+    },
+    {
+      "id": "micrograph19",
+      "image": "metaldam/micrograph19_image.png",
+      "mask": "metaldam/micrograph19_mask.png",
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "micrograph2",
+      "image": "metaldam/micrograph2_image.png",
+      "mask": "metaldam/micrograph2_mask.png",
+      "width": 1024,
+      "height": 703
+    },
+    {
+      "id": "micrograph20",
+      "image": "metaldam/micrograph20_image.png",
+      "mask": "metaldam/micrograph20_mask.png",
+      "width": 1024,
+      "height": 703
+    },
+    {
+      "id": "micrograph21",
+      "image": "metaldam/micrograph21_image.png",
+      "mask": "metaldam/micrograph21_mask.png",
+      "width": 1280,
+      "height": 895
+    },
+    {
+      "id": "micrograph22",
+      "image": "metaldam/micrograph22_image.png",
+      "mask": "metaldam/micrograph22_mask.png",
+      "width": 1280,
+      "height": 895
+    },
+    {
+      "id": "micrograph23",
+      "image": "metaldam/micrograph23_image.png",
+      "mask": "metaldam/micrograph23_mask.png",
+      "width": 1024,
+      "height": 703
+    },
+    {
+      "id": "micrograph24",
+      "image": "metaldam/micrograph24_image.png",
+      "mask": "metaldam/micrograph24_mask.png",
+      "width": 1024,
+      "height": 703
+    },
+    {
+      "id": "micrograph25",
+      "image": "metaldam/micrograph25_image.png",
+      "mask": "metaldam/micrograph25_mask.png",
+      "width": 1024,
+      "height": 703
+    },
+    {
+      "id": "micrograph26",
+      "image": "metaldam/micrograph26_image.png",
+      "mask": "metaldam/micrograph26_mask.png",
+      "width": 1024,
+      "height": 703
+    },
+    {
+      "id": "micrograph27",
+      "image": "metaldam/micrograph27_image.png",
+      "mask": "metaldam/micrograph27_mask.png",
+      "width": 1024,
+      "height": 703
+    },
+    {
+      "id": "micrograph28",
+      "image": "metaldam/micrograph28_image.png",
+      "mask": "metaldam/micrograph28_mask.png",
+      "width": 1024,
+      "height": 703
+    },
+    {
+      "id": "micrograph29",
+      "image": "metaldam/micrograph29_image.png",
+      "mask": "metaldam/micrograph29_mask.png",
+      "width": 1024,
+      "height": 703
+    },
+    {
+      "id": "micrograph3",
+      "image": "metaldam/micrograph3_image.png",
+      "mask": "metaldam/micrograph3_mask.png",
+      "width": 1024,
+      "height": 703
+    },
+    {
+      "id": "micrograph30",
+      "image": "metaldam/micrograph30_image.png",
+      "mask": "metaldam/micrograph30_mask.png",
+      "width": 1024,
+      "height": 703
+    },
+    {
+      "id": "micrograph31",
+      "image": "metaldam/micrograph31_image.png",
+      "mask": "metaldam/micrograph31_mask.png",
+      "width": 1024,
+      "height": 703
+    },
+    {
+      "id": "micrograph32",
+      "image": "metaldam/micrograph32_image.png",
+      "mask": "metaldam/micrograph32_mask.png",
+      "width": 1280,
+      "height": 895
+    },
+    {
+      "id": "micrograph33",
+      "image": "metaldam/micrograph33_image.png",
+      "mask": "metaldam/micrograph33_mask.png",
+      "width": 1024,
+      "height": 703
+    },
+    {
+      "id": "micrograph34",
+      "image": "metaldam/micrograph34_image.png",
+      "mask": "metaldam/micrograph34_mask.png",
+      "width": 1024,
+      "height": 703
+    },
+    {
+      "id": "micrograph35",
+      "image": "metaldam/micrograph35_image.png",
+      "mask": "metaldam/micrograph35_mask.png",
+      "width": 1024,
+      "height": 703
+    },
+    {
+      "id": "micrograph36",
+      "image": "metaldam/micrograph36_image.png",
+      "mask": "metaldam/micrograph36_mask.png",
+      "width": 1024,
+      "height": 703
+    },
+    {
+      "id": "micrograph37",
+      "image": "metaldam/micrograph37_image.png",
+      "mask": "metaldam/micrograph37_mask.png",
+      "width": 1024,
+      "height": 703
+    },
+    {
+      "id": "micrograph38",
+      "image": "metaldam/micrograph38_image.png",
+      "mask": "metaldam/micrograph38_mask.png",
+      "width": 1024,
+      "height": 703
+    },
+    {
+      "id": "micrograph39",
+      "image": "metaldam/micrograph39_image.png",
+      "mask": "metaldam/micrograph39_mask.png",
+      "width": 1024,
+      "height": 703
+    },
+    {
+      "id": "micrograph4",
+      "image": "metaldam/micrograph4_image.png",
+      "mask": "metaldam/micrograph4_mask.png",
+      "width": 1280,
+      "height": 895
+    },
+    {
+      "id": "micrograph40",
+      "image": "metaldam/micrograph40_image.png",
+      "mask": "metaldam/micrograph40_mask.png",
+      "width": 1024,
+      "height": 703
+    },
+    {
+      "id": "micrograph41",
+      "image": "metaldam/micrograph41_image.png",
+      "mask": "metaldam/micrograph41_mask.png",
+      "width": 1280,
+      "height": 895
+    },
+    {
+      "id": "micrograph5",
+      "image": "metaldam/micrograph5_image.png",
+      "mask": "metaldam/micrograph5_mask.png",
+      "width": 1024,
+      "height": 703
+    },
+    {
+      "id": "micrograph6",
+      "image": "metaldam/micrograph6_image.png",
+      "mask": "metaldam/micrograph6_mask.png",
+      "width": 1024,
+      "height": 703
+    },
+    {
+      "id": "micrograph7",
+      "image": "metaldam/micrograph7_image.png",
+      "mask": "metaldam/micrograph7_mask.png",
+      "width": 1024,
+      "height": 703
+    },
+    {
+      "id": "micrograph8",
+      "image": "metaldam/micrograph8_image.png",
+      "mask": "metaldam/micrograph8_mask.png",
+      "width": 1280,
+      "height": 895
+    },
+    {
+      "id": "micrograph9",
+      "image": "metaldam/micrograph9_image.png",
+      "mask": "metaldam/micrograph9_mask.png",
+      "width": 1024,
+      "height": 703
+    },
+    {
+      "id": "extra_micrograph1",
+      "image": "metaldam/extra_micrograph1_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph10",
+      "image": "metaldam/extra_micrograph10_image.png",
+      "mask": null,
+      "width": 1280,
+      "height": 894
+    },
+    {
+      "id": "extra_micrograph100",
+      "image": "metaldam/extra_micrograph100_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph101",
+      "image": "metaldam/extra_micrograph101_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph103",
+      "image": "metaldam/extra_micrograph103_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph104",
+      "image": "metaldam/extra_micrograph104_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph106",
+      "image": "metaldam/extra_micrograph106_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph107",
+      "image": "metaldam/extra_micrograph107_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph108",
+      "image": "metaldam/extra_micrograph108_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph11",
+      "image": "metaldam/extra_micrograph11_image.png",
+      "mask": null,
+      "width": 1280,
+      "height": 894
+    },
+    {
+      "id": "extra_micrograph110",
+      "image": "metaldam/extra_micrograph110_image.png",
+      "mask": null,
+      "width": 1280,
+      "height": 894
+    },
+    {
+      "id": "extra_micrograph111",
+      "image": "metaldam/extra_micrograph111_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph112",
+      "image": "metaldam/extra_micrograph112_image.png",
+      "mask": null,
+      "width": 1280,
+      "height": 894
+    },
+    {
+      "id": "extra_micrograph114",
+      "image": "metaldam/extra_micrograph114_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph115",
+      "image": "metaldam/extra_micrograph115_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph116",
+      "image": "metaldam/extra_micrograph116_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph117",
+      "image": "metaldam/extra_micrograph117_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph118",
+      "image": "metaldam/extra_micrograph118_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph119",
+      "image": "metaldam/extra_micrograph119_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph12",
+      "image": "metaldam/extra_micrograph12_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph120",
+      "image": "metaldam/extra_micrograph120_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph121",
+      "image": "metaldam/extra_micrograph121_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph122",
+      "image": "metaldam/extra_micrograph122_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph123",
+      "image": "metaldam/extra_micrograph123_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph125",
+      "image": "metaldam/extra_micrograph125_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph127",
+      "image": "metaldam/extra_micrograph127_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph128",
+      "image": "metaldam/extra_micrograph128_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph129",
+      "image": "metaldam/extra_micrograph129_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph13",
+      "image": "metaldam/extra_micrograph13_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph130",
+      "image": "metaldam/extra_micrograph130_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph131",
+      "image": "metaldam/extra_micrograph131_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph132",
+      "image": "metaldam/extra_micrograph132_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph133",
+      "image": "metaldam/extra_micrograph133_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph134",
+      "image": "metaldam/extra_micrograph134_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph136",
+      "image": "metaldam/extra_micrograph136_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph137",
+      "image": "metaldam/extra_micrograph137_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph138",
+      "image": "metaldam/extra_micrograph138_image.png",
+      "mask": null,
+      "width": 1280,
+      "height": 894
+    },
+    {
+      "id": "extra_micrograph139",
+      "image": "metaldam/extra_micrograph139_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph14",
+      "image": "metaldam/extra_micrograph14_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph141",
+      "image": "metaldam/extra_micrograph141_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph142",
+      "image": "metaldam/extra_micrograph142_image.png",
+      "mask": null,
+      "width": 1280,
+      "height": 894
+    },
+    {
+      "id": "extra_micrograph143",
+      "image": "metaldam/extra_micrograph143_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph144",
+      "image": "metaldam/extra_micrograph144_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph145",
+      "image": "metaldam/extra_micrograph145_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph146",
+      "image": "metaldam/extra_micrograph146_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph147",
+      "image": "metaldam/extra_micrograph147_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph149",
+      "image": "metaldam/extra_micrograph149_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph15",
+      "image": "metaldam/extra_micrograph15_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph150",
+      "image": "metaldam/extra_micrograph150_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph152",
+      "image": "metaldam/extra_micrograph152_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph154",
+      "image": "metaldam/extra_micrograph154_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph155",
+      "image": "metaldam/extra_micrograph155_image.png",
+      "mask": null,
+      "width": 1280,
+      "height": 894
+    },
+    {
+      "id": "extra_micrograph157",
+      "image": "metaldam/extra_micrograph157_image.png",
+      "mask": null,
+      "width": 1280,
+      "height": 894
+    },
+    {
+      "id": "extra_micrograph158",
+      "image": "metaldam/extra_micrograph158_image.png",
+      "mask": null,
+      "width": 1280,
+      "height": 894
+    },
+    {
+      "id": "extra_micrograph159",
+      "image": "metaldam/extra_micrograph159_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph160",
+      "image": "metaldam/extra_micrograph160_image.png",
+      "mask": null,
+      "width": 1280,
+      "height": 894
+    },
+    {
+      "id": "extra_micrograph161",
+      "image": "metaldam/extra_micrograph161_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph162",
+      "image": "metaldam/extra_micrograph162_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph163",
+      "image": "metaldam/extra_micrograph163_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph18",
+      "image": "metaldam/extra_micrograph18_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph19",
+      "image": "metaldam/extra_micrograph19_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph2",
+      "image": "metaldam/extra_micrograph2_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph20",
+      "image": "metaldam/extra_micrograph20_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph21",
+      "image": "metaldam/extra_micrograph21_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph22",
+      "image": "metaldam/extra_micrograph22_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph23",
+      "image": "metaldam/extra_micrograph23_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph25",
+      "image": "metaldam/extra_micrograph25_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph26",
+      "image": "metaldam/extra_micrograph26_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph27",
+      "image": "metaldam/extra_micrograph27_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph28",
+      "image": "metaldam/extra_micrograph28_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph29",
+      "image": "metaldam/extra_micrograph29_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph3",
+      "image": "metaldam/extra_micrograph3_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph30",
+      "image": "metaldam/extra_micrograph30_image.png",
+      "mask": null,
+      "width": 1280,
+      "height": 894
+    },
+    {
+      "id": "extra_micrograph31",
+      "image": "metaldam/extra_micrograph31_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph32",
+      "image": "metaldam/extra_micrograph32_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph33",
+      "image": "metaldam/extra_micrograph33_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph34",
+      "image": "metaldam/extra_micrograph34_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph37",
+      "image": "metaldam/extra_micrograph37_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph38",
+      "image": "metaldam/extra_micrograph38_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph39",
+      "image": "metaldam/extra_micrograph39_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph4",
+      "image": "metaldam/extra_micrograph4_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph40",
+      "image": "metaldam/extra_micrograph40_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph41",
+      "image": "metaldam/extra_micrograph41_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph42",
+      "image": "metaldam/extra_micrograph42_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph44",
+      "image": "metaldam/extra_micrograph44_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph45",
+      "image": "metaldam/extra_micrograph45_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph46",
+      "image": "metaldam/extra_micrograph46_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph48",
+      "image": "metaldam/extra_micrograph48_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph49",
+      "image": "metaldam/extra_micrograph49_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph5",
+      "image": "metaldam/extra_micrograph5_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph50",
+      "image": "metaldam/extra_micrograph50_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph52",
+      "image": "metaldam/extra_micrograph52_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph53",
+      "image": "metaldam/extra_micrograph53_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph54",
+      "image": "metaldam/extra_micrograph54_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph55",
+      "image": "metaldam/extra_micrograph55_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph57",
+      "image": "metaldam/extra_micrograph57_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph58",
+      "image": "metaldam/extra_micrograph58_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph59",
+      "image": "metaldam/extra_micrograph59_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph6",
+      "image": "metaldam/extra_micrograph6_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph60",
+      "image": "metaldam/extra_micrograph60_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph61",
+      "image": "metaldam/extra_micrograph61_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph63",
+      "image": "metaldam/extra_micrograph63_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph64",
+      "image": "metaldam/extra_micrograph64_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph66",
+      "image": "metaldam/extra_micrograph66_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph67",
+      "image": "metaldam/extra_micrograph67_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph68",
+      "image": "metaldam/extra_micrograph68_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph69",
+      "image": "metaldam/extra_micrograph69_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph7",
+      "image": "metaldam/extra_micrograph7_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph70",
+      "image": "metaldam/extra_micrograph70_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph71",
+      "image": "metaldam/extra_micrograph71_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph73",
+      "image": "metaldam/extra_micrograph73_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph74",
+      "image": "metaldam/extra_micrograph74_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph75",
+      "image": "metaldam/extra_micrograph75_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph76",
+      "image": "metaldam/extra_micrograph76_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph78",
+      "image": "metaldam/extra_micrograph78_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph79",
+      "image": "metaldam/extra_micrograph79_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph8",
+      "image": "metaldam/extra_micrograph8_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph80",
+      "image": "metaldam/extra_micrograph80_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph82",
+      "image": "metaldam/extra_micrograph82_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph84",
+      "image": "metaldam/extra_micrograph84_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph85",
+      "image": "metaldam/extra_micrograph85_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph87",
+      "image": "metaldam/extra_micrograph87_image.png",
+      "mask": null,
+      "width": 1280,
+      "height": 894
+    },
+    {
+      "id": "extra_micrograph88",
+      "image": "metaldam/extra_micrograph88_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph89",
+      "image": "metaldam/extra_micrograph89_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph90",
+      "image": "metaldam/extra_micrograph90_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph91",
+      "image": "metaldam/extra_micrograph91_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph92",
+      "image": "metaldam/extra_micrograph92_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph93",
+      "image": "metaldam/extra_micrograph93_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph94",
+      "image": "metaldam/extra_micrograph94_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph95",
+      "image": "metaldam/extra_micrograph95_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph96",
+      "image": "metaldam/extra_micrograph96_image.png",
+      "mask": null,
+      "width": 1280,
+      "height": 894
+    },
+    {
+      "id": "extra_micrograph97",
+      "image": "metaldam/extra_micrograph97_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    },
+    {
+      "id": "extra_micrograph99",
+      "image": "metaldam/extra_micrograph99_image.png",
+      "mask": null,
+      "width": 1024,
+      "height": 702
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "dataset": "nasa",
+  "classes": [
+    "matrix",
+    "secondary",
+    "tertiary"
+  ],
+  "splits": {
+    "train": [
+      "NASA_005",
+      "NASA_006",
+      "NASA_007",
+      "NASA_008",
+      "NASA_009",
+      "NASA_010",
+      "NASA_011",
+      "NASA_012",
+      "NASA_013",
+      "NASA_014"
+    ],
+    "val": [
+      "NASA_015",
+      "NASA_016",
+      "NASA_017",
+      "NASA_018"
+    ],
+    "test": [
+      "NASA_001",
+      "NASA_002",
+      "NASA_003",
+      "NASA_004"
+    ]
+  },
+  "labeled": [
+    "NASA_009",
+    "NASA_010",
+    "NASA_013",
+    "NASA_014"
+  ],
+  "unlabeled": [
+    "NASA_005",
+    "NASA_006",
+    "NASA_007",
+    "NASA_008",
+    "NASA_011",
+    "NASA_012"
+  ],
+  "records": [
+    {
+      "id": "NASA_001",
+      "image": "nasa/NASA_001_image.png",
+      "mask": "nasa/NASA_001_mask.png",
+      "width": 512,
+      "height": 512,
+      "source_image": "test/spot2_0d_0.tif"
+    },
+    {
+      "id": "NASA_002",
+      "image": "nasa/NASA_002_image.png",
+      "mask": "nasa/NASA_002_mask.png",
+      "width": 512,
+      "height": 512,
+      "source_image": "test/spot2_0d_4.tif"
+    },
+    {
+      "id": "NASA_003",
+      "image": "nasa/NASA_003_image.png",
+      "mask": "nasa/NASA_003_mask.png",
+      "width": 512,
+      "height": 512,
+      "source_image": "test/spot2_180d_3.tif"
+    },
+    {
+      "id": "NASA_004",
+      "image": "nasa/NASA_004_image.png",
+      "mask": "nasa/NASA_004_mask.png",
+      "width": 512,
+      "height": 512,
+      "source_image": "test/spot2_180d_5.tif"
+    },
+    {
+      "id": "NASA_005",
+      "image": "nasa/NASA_005_image.png",
+      "mask": "nasa/NASA_005_mask.png",
+      "width": 512,
+      "height": 512,
+      "source_image": "train/spot3_0d_3.tif"
+    },
+    {
+      "id": "NASA_006",
+      "image": "nasa/NASA_006_image.png",
+      "mask": "nasa/NASA_006_mask.png",
+      "width": 512,
+      "height": 512,
+      "source_image": "train/spot3_180d_2.tif"
+    },
+    {
+      "id": "NASA_007",
+      "image": "nasa/NASA_007_image.png",
+      "mask": "nasa/NASA_007_mask.png",
+      "width": 512,
+      "height": 512,
+      "source_image": "train/spot4_0d_3.tif"
+    },
+    {
+      "id": "NASA_008",
+      "image": "nasa/NASA_008_image.png",
+      "mask": "nasa/NASA_008_mask.png",
+      "width": 512,
+      "height": 512,
+      "source_image": "train/spot4_180d_2.tif"
+    },
+    {
+      "id": "NASA_009",
+      "image": "nasa/NASA_009_image.png",
+      "mask": "nasa/NASA_009_mask.png",
+      "width": 512,
+      "height": 512,
+      "source_image": "train/spot5_0d_0.tif"
+    },
+    {
+      "id": "NASA_010",
+      "image": "nasa/NASA_010_image.png",
+      "mask": "nasa/NASA_010_mask.png",
+      "width": 512,
+      "height": 512,
+      "source_image": "train/spot5_180d_2.tif"
+    },
+    {
+      "id": "NASA_011",
+      "image": "nasa/NASA_011_image.png",
+      "mask": "nasa/NASA_011_mask.png",
+      "width": 512,
+      "height": 512,
+      "source_image": "train/spot6_0d_2.tif"
+    },
+    {
+      "id": "NASA_012",
+      "image": "nasa/NASA_012_image.png",
+      "mask": "nasa/NASA_012_mask.png",
+      "width": 512,
+      "height": 512,
+      "source_image": "train/spot6_180d_7.tif"
+    },
+    {
+      "id": "NASA_013",
+      "image": "nasa/NASA_013_image.png",
+      "mask": "nasa/NASA_013_mask.png",
+      "width": 512,
+      "height": 512,
+      "source_image": "train/spot7_0d_5.tif"
+    },
+    {
+      "id": "NASA_014",
+      "image": "nasa/NASA_014_image.png",
+      "mask": "nasa/NASA_014_mask.png",
+      "width": 512,
+      "height": 512,
+      "source_image": "train/spot7_180d_3.tif"
+    },
+    {
+      "id": "NASA_015",
+      "image": "nasa/NASA_015_image.png",
+      "mask": "nasa/NASA_015_mask.png",
+      "width": 512,
+      "height": 512,
+      "source_image": "val/spot1_0d_0.tif"
+    },
+    {
+      "id": "NASA_016",
+      "image": "nasa/NASA_016_image.png",
+      "mask": "nasa/NASA_016_mask.png",
+      "width": 512,
+      "height": 512,
+      "source_image": "val/spot1_0d_1.tif"
+    },
+    {
+      "id": "NASA_017",
+      "image": "nasa/NASA_017_image.png",
+      "mask": "nasa/NASA_017_mask.png",
+      "width": 512,
+      "height": 512,
+      "source_image": "val/spot1_180d_5.tif"
+    },
+    {
+      "id": "NASA_018",
+      "image": "nasa/NASA_018_image.png",
+      "mask": "nasa/NASA_018_mask.png",
+      "width": 512,
+      "height": 512,
+      "source_image": "val/spot1_180d_6.tif"
+    }
+  ]
+}
